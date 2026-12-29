@@ -1,0 +1,23 @@
+{
+  "name": "estrella-cli",
+  "version": "1.0.0",
+  "description": "Estrella AI Coding Assistant CLI",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^10.0.3",
+    "boxen": "^9.0.0",
+    "chalk": "^6.0.1",
+    "figlet": "^1.13.2"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
